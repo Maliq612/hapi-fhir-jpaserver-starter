@@ -2,6 +2,8 @@ name: mvn spotless:check (Formatting)
 
 
 on:
+  push:
+    branches: [ '**' ]
   pull_request:
     types: [opened, reopened, synchronize]
 
